@@ -3,7 +3,7 @@ Recording the steps here to get a development environment set up to work on the 
 1. Create a new project, in Android Studio. Call it whatever you want (e.g. MixpanelDev). It’s okay to leave the com.example package, we won’t be referring to it.
 2. In the folder for your new project, rm -rf app.
 3. If you see any Gradle sync errors, ignore for now.
-4. Check out the `mixpanel-android` and `sample-mixpanel-android-application` repos in the folder of the new project. If you get a prompt about VCS roots, click ignore VCS root errors.
+4. Clone the `mixpanel-android` and `sample-mixpanel-android-application` repos in the folder of the new project. If you get a prompt about VCS roots, click ignore VCS root errors.
 5. Change the line in settings.gradle in the root of your Android Studio project to
    ```
    include ‘:mixpanel-android’, ‘:sample-android-mixpanel-integration’
