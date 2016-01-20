@@ -137,7 +137,7 @@ meta-data tag in your manifest. To get available surveys, call getSurveyIfAvaila
   has been increased to JellyBean/API 16. The minimum OS version to use basic tracking features
   has been increased to Gingerbread/API 9.
 
-#### v4.4.1
+#### [v4.4.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.4.1)
 
  * Improved support for Push notifications in Android Lollipop/API
    21. Users sending push notifications to Lollipop devices should
@@ -149,17 +149,17 @@ meta-data tag in your manifest. To get available surveys, call getSurveyIfAvaila
    compile "com.google.android.gms:play-services:3.1+" // Any version above 3.1 will work
 ```
 
-#### v4.3.1
+#### [v4.3.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.3.1)
 
  * This is a bugfix release only, to alter the handling of Surveys and In-App notifications when
    activities are removed or move to the background.
 
-#### v4.3.0
+#### [v4.3.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.3.0)
  * Added support for App Links tracking
 
  * Added a way to get super properties
 
-#### v4.2.2
+#### [v4.2.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.2.2)
 
  * Removed lint warnings from build
 
@@ -173,7 +173,7 @@ meta-data tag in your manifest. To get available surveys, call getSurveyIfAvaila
  * Fixed a bug that would cause events to be dropped when the device thinks it has a valid network
    connection, but cannot actually send data over it.
 
-#### v4.2.0
+#### [v4.2.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.2.0)
 
 * `showSurveyById` and `showNotificationById` have been added for precise control over which
   survey or notification should be displayed.
@@ -182,7 +182,7 @@ meta-data tag in your manifest. To get available surveys, call getSurveyIfAvaila
   automatically include the application version name, Android version, and manufacturer, make, and
   model of the phone.
 
-#### v4.1.0
+#### [v4.1.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.1.0)
 
 This version adds support for Android in-app notifications.
 
@@ -260,11 +260,11 @@ This version adds support for Android in-app notifications.
   </application>
   ```
 
-#### v4.0.1
+#### [v4.0.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.0.1)
 
 * Default event storage is now 5 days.
 
-#### v4.0.0
+#### [v4.0.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.0.0)
 
 This is a major release, with significant changes to library behavior.
 
@@ -382,11 +382,11 @@ This is a major release, with significant changes to library behavior.
   Use `<meta-data android:name="com.mixpanel.android.MPConfig.DisableFallback" android:value="true" />`
   to disable fallback to HTTP if HTTPS is unavailable.
 
-#### v3.3.1
+#### [v3.3.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v3.3.1)
 
 * Internal changes to improve startup performance.
 
-#### v3.3.0
+#### [v3.3.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v3.3.0)
 
 * Calls to `increment()` now accept more general types (doubles instead of longs)
   existing calls should work without changes, types are strictly more general.
@@ -394,7 +394,7 @@ This is a major release, with significant changes to library behavior.
 * Payloads of `increment()` are treated as doubles rather than longs in the internal library
 
 
-#### v3.2.0
+#### [v3.2.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v3.2.0)
 
 * The library now falls back to HTTP communication if HTTPS communication is unavailable.
   In particular, this may occur in early versions of Android that only support a small
@@ -413,11 +413,11 @@ This is a major release, with significant changes to library behavior.
 * Improvements to internal library error handling.
 
 
-#### v3.1.1
+#### [v3.1.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v3.1.1)
 
 * Bugfix and test for providing metadata with revenue analytics messages
 
-#### v3.1.0
+#### [v3.1.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v3.1.0)
 
 * Support for Mixpanel Revenue analytics
 
@@ -430,7 +430,7 @@ This is a major release, with significant changes to library behavior.
   where amount is a double representing the amount of the charge, and properties is
   a possibly null collection of properties associated with the charge.
 
-#### v3.0.0
+#### [v3.0.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v3.0.0)
 
 * Major change to configuration necessary for push notifications
 
@@ -471,22 +471,22 @@ This is a major release, with significant changes to library behavior.
   rather than "MixpanelAPI_vXXX.jar".
 
 
-#### v2.2.3
+#### [v2.2.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v2.2.3)
 
 * Use SSL api endpoint by default
 
-#### v2.2.2
+#### [v2.2.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v2.2.2)
 
 * Fix to of initPushHandling
 
-#### v2.2.1
+#### [v2.2.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v2.2.1)
 
 * Changes to handling of catastrophic database failures (for example, full disks)
 
   The Mixpanel library will now truncate its database in the face of full disks or corrupted
   databases.
 
-#### v2.2
+#### [v2.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v2.2.0)
 
 * Changes to default properties sent with every event
 
@@ -506,7 +506,7 @@ This is a major release, with significant changes to library behavior.
   Mixpanel will no longer retry sending messages when it encounters
   out of memory errors during send.
 
-#### v2.1
+#### [v2.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v2.1.0)
 
 * Support for Mixpanel push notifications
 
@@ -549,7 +549,7 @@ This is a major release, with significant changes to library behavior.
    Unit tests are an Eclipse project under
    test/, are run against the demo application
 
-#### v2.0
+#### [v2.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v2.0)
 
 * Added support for Mixpanel People
 * Added MPConfig object for easier configurability
