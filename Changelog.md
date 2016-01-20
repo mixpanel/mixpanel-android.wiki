@@ -1,17 +1,17 @@
-#### v4.7.0
+#### [v4.7.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.7.0)
  * Add the support for API 23
  * Enhance the inapp notification rendering
 
-#### v4.6.4
+#### [v4.6.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.6.4)
  * Add a feature where the images of in-app notifications will be
  * cached locally after the first successful download
 
-#### v4.6.3
+#### [v4.6.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.6.3)
  * Fix a bug where the user defined listener (by calling
    mMixpanel.getPeople().addOnMixpanelUpdatesReceivedListener())
    is not called on new variants receiving
 
-#### v4.6.1
+#### [v4.6.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.6.1)
  * The Mixpanel library no longer uses the default SSLSocketFactory
    from the system schema registry, instead preferring the system
    defaults. Most users will not need to make any changes to their
@@ -19,7 +19,7 @@
    uses, call MPConfig.getInstance(context).setSSLSocketFactory(socketFactory)
 
 
-#### v4.6
+#### [v4.6](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.6.0)
  * Mixpanel A/B testing is now supported on Android. Users can
    register and recieve A/B testing tweaks and alter application look
    and feel using the Mixpanel A/B testing tool.
@@ -44,7 +44,7 @@
 
  * Added a new configuration for flush interval when the app is in debug mode, defaults to 1 second
 
-#### v4.5.3
+#### [v4.5.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.5.3)
 
  * Disable $app_open event by default. Users can opt-in to sending automatic $app_open events by adding
 
@@ -53,19 +53,19 @@
        android:value="false" />
  ```
 
-#### v4.5.2
+#### [v4.5.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.5.2)
 
  * Low level features to allow for more advanced push notifications
 
  * Bugfix, honor DisableFallback setting in checks for surveys and in-app notifications
 
-#### v4.5.1
+#### [v4.5.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.5.1)
 
  * Update pom to allow users of gradle and maven to use the library without specifying packaging aar packaging.
 
  * Fix issue that prevented building from source in Eclipse
 
-#### v4.5
+#### [v4.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.5.0)
 
  * Introducing dynamic event binding! Developers and stakeholders can now bind Mixpanel events to
  user interactions using the UI in the Mixpanel web application.
