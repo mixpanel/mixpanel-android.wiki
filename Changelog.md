@@ -1,25 +1,17 @@
-Changelog
----------
-
 #### v4.7.0
-
  * Add the support for API 23
  * Enhance the inapp notification rendering
 
-#### v4.6.4
-
+#### v4.6.4 ()
  * Add a feature where the images of in-app notifications will be
  * cached locally after the first successful download
 
 #### v4.6.3
-
  * Fix a bug where the user defined listener (by calling
    mMixpanel.getPeople().addOnMixpanelUpdatesReceivedListener())
    is not called on new variants receiving
 
-
 #### v4.6.1
-
  * The Mixpanel library no longer uses the default SSLSocketFactory
    from the system schema registry, instead preferring the system
    defaults. Most users will not need to make any changes to their
@@ -28,13 +20,11 @@ Changelog
 
 
 #### v4.6
-
  * Mixpanel A/B testing is now supported on Android. Users can
    register and recieve A/B testing tweaks and alter application look
    and feel using the Mixpanel A/B testing tool.
 
  * Addition of
-
        trackMap(String, Map<String, Object>)
        registerSuperPropertiesMap(String, Map<String, Object>)
        registerSuperPropertiesOnceMap(String, Map<String, Object>)
