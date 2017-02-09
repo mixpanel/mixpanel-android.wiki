@@ -1,3 +1,105 @@
+#### [v4.9.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.3)
+_December 21st - 2016_
+### We are deprecating surveys as in 4.9.3. Surveys will be completely removed from the SDK soon.
+- Crash fixes:
+  - `ConcurrentModificationException` when using `addOnMixpanelUpdatesReceivedListener`.
+  - `ConcurrentModificationException` when using `Tweaks.getDefaultValues()`
+  - `NullPointerException` when destroying a survey.
+- Improvements:
+  - No network attempts to visual editor if it's not connected (this will remove all the error logs you guys are seeing in debug mode). 
+  -  New meta-tag flag: `com.mixpanel.android.MPConfig.IgnoreInvisibleViewsVisualEditor`. Set this boolean to true if you don't want invisible views to be sent to our visual editors (AB Test or Codeless).
+
+#### [v4.9.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.2)
+_September 2nd - 2016_
+- Crash fixes:
+  - `NoClassDefFoundError` on some Samsung devices when using `BluetoothAdapter`
+- Bug Fixes:
+  - Tweak-related bugs with some of our improvements (below).
+- Improvements:
+  - New API: `getPushRegistrationId` to retrieve the device push token through a mixpanel instance.
+  - Add proguard rules.
+  - Ability to remove a single push token through `clearPushRegistrationId(token)`.
+  - Ability to remove a people property through `remove(name, value)`
+  - Ability to disable the `ViewCrawler` (AB Test/Codeless) for specific project tokens (handy if you have multiple mixpanel instances). To use this feature:
+    
+    ```
+    <meta-data android:name="com.mixpanel.android.MPConfig.DisableViewCrawlerForProjects"
+        android:resource="@array/my_project_list" />
+    ```
+    
+    And define the following on your `array.xml`:
+    
+    ```
+    <resources>
+    <string-array name="my_project_list">
+    <item>project token 1</item>
+    <item>project token 2</item>
+    </string-array>
+    </resources>
+    ```
+  -  Ability to add listeners to know when tweaks are updated:
+    
+    ```
+    MixpanelAPI.getInstance(context, API_TOKEN). addOnMixpanelTweakUpdatedListener(<your listener>)
+    ```
+  -  Push notification enhancements: From mixpanel.com you can now use the following keys as part of a push notification payload:
+    
+    `mp_icnm_l` Large icon to be used on a push notification.
+    `mp_icnm_w` White icon to be used on Lollipop and above.
+    `mp_color` Color to be used on Lollipop and above (#argb).
+    Example of a payload:
+    
+    ```
+    {"mp_icnm":"an_icon", "mp_icnm_l":"big_icon", "mp_icnm_w":"white_icon","mp_color":"#FFAA0000"}
+    ```
+  -  Time events are persisted across user sessions.
+  -  Upgrade GCM and avoid using deprecated GCM APIs. **Your Google Play Services library must be 7.5.0 or above**
+
+#### [v4.9.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.0)
+_July 1st - 2016_
+- Crash fixes:
+  - Activity life cycle callbacks in old Android APIs.
+  - `OutOfMemoryError` for in-app and ab test.
+  - `NullPointerException` when accessing people profiles after resetting a Mixpanel instance.
+- Bug Fixes:
+  - Resize survey texts to fit any screen.
+  - AB Test working in emulators running new Android APIs.
+  - Proper data resetting after calling `reset()`.
+- Improvements:
+  - Hide next/previous arrows on surveys when there are no next/previous questions.
+  - Added an LRU Cache to re-use & quickly access images.
+
+#### [v4.8.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.8.7)
+_May 11st - 2016_
+- Bug fixes:
+  - Get real available memory to avoid displaying small images when there's enough space.
+  - In-app notifications: improved layout for certain devices (no overlap with text and correct image alignment).
+
+#### [v4.8.6](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.8.6)
+_April 22nd - 2016_
+- New features:
+  - New in-app notification styles: dark & light!
+  - Added `OfflineMode`
+- Bug fixes:
+  - Clear pre-filled answers on surveys
+  - Exit A/B test experiments when they are turned off
+
+#### [v4.8.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.8.5)
+_March 25th - 2016_
+- New features:
+  - Surveys are now translated to spanish.
+  - Automatically flush events when the app goes to the background. Available for Android API 14 and above.
+  - Flush all events in the queue regardless of its size.
+  - New HTTP test cases
+- Crash fixes:
+  - NPE if the context is a `BridgeContext`.
+  - Handle all exceptions on `HttpService` to avoid crash.
+  - Strict Mode: Leak when registering a sensor listener.
+  - `Survey` parceable: wrong `CREATOR` object.
+- Bug fixes:
+  - Remove `GET_ACCOUNTS` permission.
+  - Remove unused play services. Only `gcm` and `base` are needed.
+
 #### [v4.8.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.8.0)
 _February 9th - 2016_
  * New features:
