@@ -1,3 +1,15 @@
+#### [v4.9.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.4)
+_February 14th - 2017_
+
+In addition to the standard dark or light message templates, you can now customize the format of your in-app messages to ensure they are on-brand:
+* Customize text, background, and button colors
+* Remove image fades
+* Select large or standard image footprints by hiding text
+* Add a secondary call-to-action button for multiple deep-linking paths
+
+Improvements:
+  - Custom logger. Use `MPLog` and [customize your minimum log level](https://github.com/mixpanel/mixpanel-android/blob/v4.9.4/src/main/java/com/mixpanel/android/util/MPLog.java#L17).
+
 #### [v4.9.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.3)
 _December 21st - 2016_
 ### We are deprecating surveys as in 4.9.3. Surveys will be completely removed from the SDK soon.
