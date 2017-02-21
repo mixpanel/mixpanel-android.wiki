@@ -1,3 +1,10 @@
+#### [v4.9.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.5)
+_February 20th - 2017_
+
+We now can track open push notifications (for API 14 and above). Events that will be automatically sent (like iOS):
+- `$app_open` will be tracked if the user taps on the push notification. campaign_id and message_id are sent as well as message_type=push.
+- `$campaign_received` will be tracked if the app receives a push while the app is running in the foreground. Same properties as before are sent.
+
 #### [v4.9.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.4)
 _February 14th - 2017_
 
