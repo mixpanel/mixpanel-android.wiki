@@ -1,3 +1,8 @@
+#### [v4.9.6](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.6)
+_February 24th - 2017_
+
+Fix NoSuchMethodError for API below 23 when showing a mini in-app notification (#431)
+
 #### [v4.9.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.5)
 _February 20th - 2017_
 
