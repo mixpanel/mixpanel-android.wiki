@@ -1,3 +1,8 @@
+#### [v4.9.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.7)
+_March 1st - 2017_
+
+Fix crash for API below 21 ([#434](https://github.com/mixpanel/mixpanel-android/issues/434))
+
 #### [v4.9.6](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.6)
 _February 24th - 2017_
 
