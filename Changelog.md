@@ -1,3 +1,8 @@
+#### [v4.9.8](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.8)
+_March 8th - 2017_
+
+Remove `BLUETOOTH` permission and make it optional again.
+
 #### [v4.9.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.7)
 _March 1st - 2017_
 
