@@ -1,3 +1,8 @@
+#### [v5.0.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.0.0)
+_April 3rd - 2017_
+
+We have fully removed surveys after three months of being deprecated.
+
 #### [v4.9.8](https://github.com/mixpanel/mixpanel-android/releases/tag/v4.9.8)
 _March 8th - 2017_
 
