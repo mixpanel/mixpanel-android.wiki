@@ -1,3 +1,22 @@
+#### [v5.0.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.0.1)
+_April 14th - 2017_
+
+Fixes:
+- Fix ConcurrentModificationException in Tweaks https://github.com/mixpanel/mixpanel-android/issues/414
+- Fix ConcurrentModificationException on `OnMixpanelUpdatesReceivedListener` https://github.com/mixpanel/mixpanel-android/issues/395
+- Update log output to be consistent with property names
+- `getActiveNetworkInfo` proper handling: it could return `null`. Fix https://github.com/mixpanel/mixpanel-android/pull/445
+
+New features:
+- Thanks to https://github.com/mixpanel/mixpanel-android/pull/283 you can now specify your notifications behavior (sound, vibration, etc..) by using a meta-tag:
+```
+<meta-data
+            android:name="com.mixpanel.android.MPConfig.NotificationDefaults"
+            android:value="1"/>
+```
+You can use any of the following values: https://developer.android.com/reference/android/app/Notification.html#DEFAULT_ALL
+
+
 #### [v5.0.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.0.0)
 _April 3rd - 2017_
 
