@@ -1,3 +1,7 @@
+#### [v5.0.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.0.2)
+_April 24th - 2017_
+
+- Fix crash when takeover activity is not defined in the AndroidManifest.xml https://github.com/mixpanel/mixpanel-android/pull/451
 #### [v5.0.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.0.1)
 _April 14th - 2017_
 
