@@ -1,3 +1,9 @@
+#### [v5.1.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.1)
+_May 26th - 2017_
+
+Fixes [#464](https://github.com/mixpanel/mixpanel-android/issues/464)
+
+
 #### [v5.1.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.0)
 _May 22nd - 2017_
 
