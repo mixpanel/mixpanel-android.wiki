@@ -1,3 +1,9 @@
+#### [v5.1.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.2)
+_June 6th - 2017_
+
+- Fix memory leak https://github.com/mixpanel/mixpanel-android/issues/463
+- Add `eventElapsedTime()` API to retrieve the time elapsed for the named event since `timeEvent()` was called.
+
 #### [v5.1.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.1)
 _May 26th - 2017_
 
