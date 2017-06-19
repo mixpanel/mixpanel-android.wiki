@@ -1,3 +1,7 @@
+#### [v5.1.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.3)
+_June 19th - 2017_
+- We added support for tracking Mixpanel smart notifications (https://github.com/mixpanel/mixpanel-android/pull/467)
+
 #### [v5.1.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.2)
 _June 6th - 2017_
 
