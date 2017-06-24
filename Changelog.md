@@ -1,3 +1,7 @@
+#### [v5.1.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.4)
+_June 23rd - 2017_
+- Prevent in-app notifications from showing more than once (https://github.com/mixpanel/mixpanel-android/pull/469)
+
 #### [v5.1.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.3)
 _June 19th - 2017_
 - We added support for tracking Mixpanel smart notifications (https://github.com/mixpanel/mixpanel-android/pull/467)
