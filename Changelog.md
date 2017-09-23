@@ -1,3 +1,46 @@
+#### [v5.2.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.0)
+_September 23rd - 2017_
+### New features
+- We now persist Tweaks and AB test experiments!
+- Android Oreo support. If you want to customize your notifications channel for devices running 26 or above you can use the following new keys:
+```xml
+<meta-data android:name="com.mixpanel.android.MPConfig.NotificationChannelId"
+                   android:value="mixpanel_id" />
+
+<meta-data android:name="com.mixpanel.android.MPConfig.NotificationChannelName"
+                   android:value="mixpanel" />
+
+<meta-data android:name="com.mixpanel.android.MPConfig.NotificationChannelImportance"
+                   android:value="4" /> <!-- IMPORTANCE_HIGH -->
+```
+- Add option to specify whether or not Mixpanel will determine geolocation information using the client IP (see `ip=1` in https://mixpanel.com/help/reference/http for more information). Example of use:
+```xml
+<meta-data android:name="com.mixpanel.android.MPConfig.UseIpAddressForGeolocation"
+                   android:value="false" />
+```
+- You can now specify maximum and minimum values for your tweaks with `longTweak` `intTweak` `doubleTweak` and `floatTweak`.
+### Fixes
+- Fix `SecurityException` crash on some Samsung devices running 7.0 due to missing `BLUETOOTH` permission (fixes https://github.com/mixpanel/mixpanel-android/issues/424)
+- Call `onMixpanelTweakUpdated` only after tweaks are updated (fixes https://github.com/mixpanel/mixpanel-android/issues/472)
+- Fix random crash on emulators (https://github.com/mixpanel/mixpanel-android/issues/417)
+- Fix crash using mini in-app notifications when trying to remove a notification while the activity was being destroyed (fixes https://github.com/mixpanel/mixpanel-android/issues/400)
+- Fix crash if we tried to show an in-app before `people.identify()` is called (fixes https://github.com/mixpanel/mixpanel-android/issues/449)
+- Fix `BadParceableException` for activities with unparceable intents (fixes https://github.com/mixpanel/mixpanel-android/issues/251)
+- Specify locale to calculate session length so session lengths are always in seconds.
+
+### Improvements
+- Various AB tests and Codeless events improvements (see PR for more details https://github.com/mixpanel/mixpanel-android/pull/492)
+- Remove fallback urls support. The following meta-tags won't have any effect: 
+```
+com.mixpanel.android.MPConfig.DisableFallback
+com.mixpanel.android.MPConfig.EventsFallbackEndpoint 
+com.mixpanel.android.MPConfig.DecideFallbackEndpoint 
+com.mixpanel.android.MPConfig.PeopleFallbackEndpoint
+```
+- Change thread priority from `THREAD_PRIORITY_LESS_FAVORABLE` to `THREAD_PRIORITY_BACKGROUND`
+- Track whether the user tapped on the primary or secondary button in an in-app notification. We also now track `$campaign_open` even if there is no cta url
+- Cast `campaign_id` and `message_id` to integers
+
 #### [v5.1.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.1.4)
 _June 23rd - 2017_
 - Prevent in-app notifications from showing more than once (https://github.com/mixpanel/mixpanel-android/pull/469)
