@@ -1,3 +1,11 @@
+#### [v5.2.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.1)
+_October 9th - 2017_
+### Fixes
+- When running an experiment with multiple tweaks, only one was applied.
+### Improvements
+- We now persist variants as soon as the SDK receives them. In our previous release we relied on the call of `joinExperimentsIfAvailable()` method.
+- We now apply persisted tweaks even if they are not declared yet.
+
 #### [v5.2.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.0)
 _September 23rd - 2017_
 ### New features
