@@ -1,3 +1,11 @@
+#### [v5.2.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.2)
+_December 11th - 2017_
+### New features
+- Added support for Urban Airship integration
+
+### Fixes
+- Fix `NullPointerException` on `Pair.hashCode()`: https://github.com/mixpanel/mixpanel-android/issues/507 and https://github.com/mixpanel/mixpanel-android/issues/515
+
 #### [v5.2.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.1)
 _October 9th - 2017_
 ### Fixes
