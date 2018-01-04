@@ -1,3 +1,8 @@
+#### [v5.2.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.3)
+_January 04th - 2018_
+- Remove unused code
+- Fix https://github.com/mixpanel/mixpanel-android/issues/505
+
 #### [v5.2.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.2)
 _December 11th - 2017_
 ### New features
