@@ -1,3 +1,7 @@
+#### [v5.2.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.4)
+_January 23rd - 2018_
+- Fixes `IllegalStateException` when removing a mini in-app notification (https://github.com/mixpanel/mixpanel-android/issues/516)
+
 #### [v5.2.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.3)
 _January 04th - 2018_
 - Remove unused code
