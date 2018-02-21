@@ -1,3 +1,32 @@
+#### [v5.3.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.3.0)
+_February 20th - 2018_
+You can now change Mixpanel endpoints at runtime by using the following APIs:
+
+```
+MPConfig.getInstance(this).setEventsEndpoint("https://myapp.company.com/trackendpoint/");
+```
+
+```
+MPConfig.getInstance(this).setPeopleEndpoint("https://myapp.company.com/peopleendpoint/");
+```
+
+```
+MPConfig.getInstance(this).setDecideEndpoint("https://myapp.company.com/decidepoint/");
+```
+
+If you wish to restore Mixpanel values you can use the following APIs:
+```
+MPConfig.getInstance(this).setMixpanelEventsEndpoint();
+```
+
+```
+MPConfig.getInstance(this).setMixpanelPeopleEndpoint();
+```
+
+```
+MPConfig.getInstance(this).setMixpanelDecideEndpoint();
+```
+
 #### [v5.2.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.2.4)
 _January 23rd - 2018_
 - Fixes `IllegalStateException` when removing a mini in-app notification (https://github.com/mixpanel/mixpanel-android/issues/516)
