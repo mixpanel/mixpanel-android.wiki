@@ -1,3 +1,17 @@
+#### [v5.3.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.3.1)
+_April 10th - 2018_
+### Fixes
+- Prevent double tracking for some experiments
+- Prevent tweaks declaration before they have been explicitly declared in code. Fixes https://github.com/mixpanel/mixpanel-android/issues/531
+- Fix in-app notification crash https://github.com/mixpanel/mixpanel-android/issues/516
+
+### Improvements:
+- Tweaks are cleared after calling `reset()` now.
+- Added logic to prevent dup events at ingestion time
+- Apply all editor changes at once when connected to Mixpanel UI builder
+- Increase data expiration max time value
+
+
 #### [v5.3.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.3.0)
 _February 20th - 2018_
 You can now change Mixpanel endpoints at runtime by using the following APIs:
