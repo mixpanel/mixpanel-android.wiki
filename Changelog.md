@@ -1,3 +1,7 @@
+#### [v5.4.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.4.5)
+_January 31st - 2019_
+Pass flag to backend indicating when $distinct_id might have been set to a pre-existing $distinct_id value instead of a generated UUID (used when resolving aliases)
+
 #### [v5.3.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.3.1)
 _April 10th - 2018_
 ### Fixes
