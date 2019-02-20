@@ -1,6 +1,94 @@
+#### [v5.5.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.5.0)
+_February 20th - 2019_
+### FCM Support
+GCM has been officially removed from the SDK. The following information is useful for existing and new Mixpanel customers:
+
+**How to remove GCM from an existing app**
+1. Open your `AndroidManifest.xml` file an remove the following permissions since they are included in FCM already:
+
+```xml
+<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+<uses-permission android:name="android.permission.GET_ACCOUNTS" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+<permission android:name="YOUR_PACKAGE.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+<uses-permission android:name="YOUR_PACKAGE.permission.C2D_MESSAGE" />
+```
+
+2. Remove the following tag from your `AndroidManifest.xml` file:
+
+```xml
+<receiver android:name="com.mixpanel.android.mpmetrics.GCMReceiver"
+        android:permission="com.google.android.c2dm.permission.SEND" >
+        <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+                <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+                <category android:name="YOUR_PACKAGE" />
+         </intent-filter>
+</receiver>
+```
+
+3. Remove GCM from your gradle dependencies:
+
+```gradle
+dependencies {
+      compile 'com.google.android.gms:play-services-gcm:10.0.1'   // Remove this line
+      ....
+}
+```
+
+4. Remove any reference to `People.initPushHandling(senderId)` since it's no longer used:
+
+```java
+MixpanelAPI.getInstance(this).getPeople().initPushHandling(SENDER_ID); // Remove this line
+```
+
+
+**How to add FCM to your app**
+1. Add the following tag inside your `application` tag in your `AndroidManifest.xml` file:
+
+```xml
+<application>
+     ...
+     <service
+            android:name="com.mixpanel.android.mpmetrics.MixpanelFCMMessagingService"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+      </service>
+     ...
+</application>
+```
+
+2. Add FCM to your gradle dependencies. You should already have Google Services added, but double check that's the case:
+
+```gradle
+buildscript {
+     ...
+     dependencies {
+           classpath 'com.google.gms:google-services:4.1.0'
+           ...
+     }
+}
+
+dependencies {
+     implementation 'com.google.firebase:firebase-messaging:17.3.4'
+     ...
+}
+
+apply plugin: 'com.google.gms.google-services'
+```
+
+3. Place your `google-services.json` file to your Android project. You can grab that file from your [Firebase Console center](https://support.google.com/firebase/answer/7015592?hl=en). 
+
+4. We suggest to update your GCM API Key on mixpanel.com and use your FCM Server Key instead. Notice that your existing GCM Key it's now called Legacy token and it is still supported.
+
+5. Enjoy!
+
 #### [v5.4.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.4.5)
 _January 31st - 2019_
-Pass flag to backend indicating when $distinct_id might have been set to a pre-existing $distinct_id value instead of a generated UUID (used when resolving aliases)
+- Pass flag to backend indicating when $distinct_id might have been set to a pre-existing $distinct_id value instead of a generated UUID (used when resolving aliases)
 
 #### [v5.3.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.3.1)
 _April 10th - 2018_
