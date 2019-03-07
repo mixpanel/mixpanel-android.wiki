@@ -1,3 +1,43 @@
+#### [v5.5.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.5.1)
+_March 7th - 2019_
+### FCM improvements
+#### Fixes
+- Use `LruCache` from `android.util` and remove any dependencies with supportv4 library
+- Push token was not set-up correctly if a user was not identified
+
+#### Improvements
+- ##### Allow sub-classes to override push notifications payload
+```java
+public class CustomMixpanelFirebaseMessaging extends MixpanelFCMMessagingService {
+    @Override
+    protected void onMessageReceived(Context context, Intent intent) {
+        if (intent.getExtras().containsKey("mp_message")) {
+            intent.putExtra("mp_message", "CUSTOM MESSAGE");
+        }
+        super.onMessageReceived(context, intent);
+    }
+}
+```
+- ##### Support when more than one push provider is used
+Google doesn't allow an app to have more than one handler for `com.google.firebase.MESSAGING_EVENT` intent filter. Only the first registered service will handle a firebase message. If you need to use multiple push providers, you can now easily access Mixpanel FCM handler from your custom class. Register your custom FirebaseMessagingService service and:
+```java
+public class PushProvidersHandler extends FirebaseMessagingService {
+    @Override
+    public void onNewToken(String s) {
+        super.onNewToken(s);
+        MixpanelFCMMessagingService.addToken(s);
+    }
+
+    @Override
+    public void onMessageReceived(RemoteMessage remoteMessage) {
+        super.onMessageReceived(remoteMessage);
+        if (remoteMessage.getData().containsKey("mp_message")) {
+            MixpanelFCMMessagingService.showPushNotification(getApplicationContext(), remoteMessage.toIntent());
+        }
+    }
+}
+```
+
 #### [v5.5.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.5.0)
 _February 20th - 2019_
 ### FCM Support
