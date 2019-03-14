@@ -1,3 +1,10 @@
+#### [v5.5.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.5.2)
+_March 14th - 2019_
+### Event triggered in-app notifications support
+Currently users have no control over when an in-app notification shows up. With this release users can now control when an in-app gets displayed based on an event that they track within their app. This "trigger" event is defined during message creation at www.mixpanel.com.
+
+You can additionally filter the event based on properties that are tracked along with the event for even finer controls.
+
 #### [v5.5.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.5.1)
 _March 7th - 2019_
 ### FCM improvements
