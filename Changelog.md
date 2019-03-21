@@ -1,3 +1,11 @@
+#### [v5.6.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.0)
+_March 21st - 2019_
+### Support for account-level analytics
+#### New Features
+- Set, add, and remove groups the user belongs to.
+- Track events with specific groups
+- Support for group-level profiles—set, update, and remove properties on account/group objects in Mixpanel
+
 #### [v5.5.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.5.2)
 _March 14th - 2019_
 ### Event triggered in-app notifications support
