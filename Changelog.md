@@ -1,3 +1,11 @@
+#### [v5.6.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.1)
+_May 10th - 2019_
+### Bug fixes
+#### Fixes
+- Avoid `OutOfMemoryError` when loading in-app notifications in low-end devices
+- Do not send `$carrier` property if empty. Parity with other SDKs
+- Preserve user opt-out status when initializing the SDK
+
 #### [v5.6.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.0)
 _March 21st - 2019_
 ### Support for account-level analytics
