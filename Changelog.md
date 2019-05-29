@@ -136,7 +136,7 @@ buildscript {
 }
 
 dependencies {
-     implementation 'com.google.firebase:firebase-messaging:17.3.4'
+     implementation 'com.google.firebase:firebase-messaging:17.3.4' // It must be higher than 16.2.0
      ...
 }
 
