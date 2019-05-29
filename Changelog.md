@@ -1,3 +1,9 @@
+#### [v5.6.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.2)
+_May 29th - 2019_
+### Bug fixes
+#### Fixes
+- Fix fading on takeover in-app notifications not being present for some Android devices
+
 #### [v5.6.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.1)
 _May 10th - 2019_
 ### Bug fixes
