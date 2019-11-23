@@ -1,3 +1,17 @@
+#### [v5.6.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.7)
+_November 22nd - 2019_
+
+#### Fixes
+- Crash when formatting timezones due to OEM bug https://github.com/mixpanel/mixpanel-android/issues/567
+- Fix `ArrayOutOfBoundsException` due to OEM bug https://github.com/mixpanel/mixpanel-android/issues/241
+- Use current loop handler when waiting for UA integration
+- Better FCM initialization to avoid warnings and fix crash when using other FCM providers https://github.com/mixpanel/mixpanel-android/issues/608
+
+#### New features
+- Added `$ae_total_app_sessions` and `$ae_total_app_session_length`. Parity with iOS (thanks @Ivansap!)
+- Allow passing super properties when initializing the library. Addresses https://github.com/mixpanel/mixpanel-android/issues/597
+ 
+
 #### [v5.6.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.2)
 _May 29th - 2019_
 ### Bug fixes
