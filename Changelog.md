@@ -1,3 +1,10 @@
+#### [v5.6.8](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.8)
+_November 27th - 2019_
+
+#### Fixes
+- Added back `MixpanelAPI.getInstance(this, MY_TOKEN, optOutStatusDefaultFlag)`
+- Check if the tweak name is null to avoid potential crash when declaring it.
+
 #### [v5.6.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.7)
 _November 22nd - 2019_
 
