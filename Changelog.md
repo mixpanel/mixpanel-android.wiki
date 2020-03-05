@@ -1,3 +1,50 @@
+#### [v5.8.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.0)
+_March 4th - 2020_
+
+### New features
+- Referrer details are now fetched from Google Play since `INSTALL_REFERRER` message is no longer supported by Google. If you have the following lines, please remove them from your `AndroidManifest.xml`:
+
+**_Remove:_**
+```
+<receiver
+  android:name="com.mixpanel.android.mpmetrics.InstallReferrerReceiver"
+  android:exported="true">
+  <intent-filter>
+    <action android:name="com.android.vending.INSTALL_REFERRER" />
+  </intent-filter>
+</receiver>
+```
+
+You now need to use a new Google dependency to be able to track your referrer details. Update your `build.gradle` file and add the following dependency:
+
+**_Add:_**
+```
+dependencies {
+        implementation 'com.android.installreferrer:installreferrer:1.1'
+        ...
+}
+```
+
+As before, Mixpanel referrer track will inspect the referrer and not only set a new property `referrer` but will also look for the following keys and set them as event properties separately (if available): `utm_source`, `utm_medium`, `utm_term`, `utm_content` and `utm_campaign`.
+
+### Fixes
+- `ConcurrentModificationException` using super properties (https://github.com/mixpanel/mixpanel-android/issues/658)
+- Track session lengths as a numbers and not strings.
+- In-app notification `NullPointerException`.
+- Capture exception when writing on SQLite and restore state.
+- Do not allow `null` values as `distinct_id`.
+
+#### [v5.7.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.7.0)
+_February 13th - 2020_
+
+#### Features
+- Additional support for rich push notifications: you can now include images, buttons, and more
+- You can now track when a push notification was dismissed. Replacing existing events (backwards compatible) and adding new ones: `$push_notification_received`, `$push_notification_tap`, `$push_notification_dismissed` for notifications sent from Mixpanel.
+- Add geolocation flag to people updates (https://github.com/mixpanel/mixpanel-android/pull/656)
+
+#### Fixes
+- Always union an existing device token. Useful if the device token was removed previously but still valid.
+
 #### [v5.6.8](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.6.8)
 _November 27th - 2019_
 
