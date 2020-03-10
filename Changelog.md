@@ -1,7 +1,13 @@
+#### [v5.8.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.1)
+_March 10th - 2020_
+
+## Fixes
+- Catch all exceptions when reading referrer details from Google Play to avoid potential crash
+
 #### [v5.8.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.0)
 _March 4th - 2020_
 
-### New features
+## New features
 - Referrer details are now fetched from Google Play since `INSTALL_REFERRER` message is no longer supported by Google. If you have the following lines, please remove them from your `AndroidManifest.xml`:
 
 **_Remove:_**
@@ -27,7 +33,7 @@ dependencies {
 
 As before, Mixpanel referrer track will inspect the referrer and not only set a new property `referrer` but will also look for the following keys and set them as event properties separately (if available): `utm_source`, `utm_medium`, `utm_term`, `utm_content` and `utm_campaign`.
 
-### Fixes
+## Fixes
 - `ConcurrentModificationException` using super properties (https://github.com/mixpanel/mixpanel-android/issues/658)
 - Track session lengths as a numbers and not strings.
 - In-app notification `NullPointerException`.
