@@ -1,3 +1,12 @@
+#### [v5.8.2](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.2)
+_March 25th - 2020_
+
+#### Fixes
+- Added `$radio` property (iOS parity) as a super property. You'll need to request permission for `READ_PHONE_STATE` if you want to have access to that property.
+- Ensure web links are always open in a browser
+- Fixed tracking `Message Received` under certain cases.
+- Added compatibility with installreferrer 1.0 (`IllegalArgumentException` was thrown - fixes https://github.com/mixpanel/mixpanel-android/issues/678)
+
 #### [v5.8.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.1)
 _March 10th - 2020_
 
