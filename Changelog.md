@@ -1,3 +1,10 @@
+#### [v5.8.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.4)
+_June 29th - 2020_
+
+#### Fixes
+- Fix `SecurityException` crash on `InstallReferrerPlay` class. More info: https://github.com/mixpanel/mixpanel-android/issues/700
+
+
 #### [v5.8.3](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.3)
 _April 21st - 2020_
 
