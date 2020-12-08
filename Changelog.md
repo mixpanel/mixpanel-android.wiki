@@ -1,3 +1,12 @@
+#### [v5.8.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.5)
+_Sept 24th - 2020_
+#### Fixes
+- Fix crash MixpanelNotificationRouteActivity.handleRouteIntent 
+https://github.com/mixpanel/mixpanel-android/pull/707
+
+- Fix the crash for android 5.x if the rich notifiction with a button
+https://github.com/mixpanel/mixpanel-android/pull/706
+
 #### [v5.8.4](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.4)
 _June 29th - 2020_
 
