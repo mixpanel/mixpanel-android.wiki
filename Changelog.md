@@ -1,3 +1,12 @@
+#### [v5.8.6](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.6)
+_Jan 15th - 2021_
+#### Fixes
+- Remove the legacy gesture tracker that causes crashes
+https://github.com/mixpanel/mixpanel-android/pull/721
+
+- Use SecureRandom instead of Random
+https://github.com/mixpanel/mixpanel-android/pull/697
+
 #### [v5.8.5](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.5)
 _Sept 24th - 2020_
 #### Fixes
