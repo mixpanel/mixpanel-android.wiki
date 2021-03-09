@@ -1,3 +1,12 @@
+#### [v5.8.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.6)
+_Mar 9th - 2021_
+#### Fixes
+- Replace deprecated view drawing cache API 
+https://github.com/mixpanel/mixpanel-android/pull/724
+
+- Change Android mixpanel default properties ($app_release, $app_build_number) from number to string
+https://github.com/mixpanel/mixpanel-android/pull/723
+
 #### [v5.8.6](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.6)
 _Jan 15th - 2021_
 #### Fixes
