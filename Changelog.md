@@ -1,4 +1,10 @@
-#### [v5.8.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.6)
+#### [v5.8.8](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.8)
+_Mar 25th - 2021_
+#### Fixes
+- Crash prevention on getScaledScreenshot when rootView is not measured yet
+https://github.com/mixpanel/mixpanel-android/pull/729
+
+#### [v5.8.7](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.7)
 _Mar 9th - 2021_
 #### Fixes
 - Replace deprecated view drawing cache API 
