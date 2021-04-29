@@ -1,3 +1,17 @@
+#### [v5.9.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.9.0)
+_April 29th - 2021_
+#### New
+- add `setUseIpAddressForGeolocation`, `setEnableLogging` and `setServerURL`
+https://github.com/mixpanel/mixpanel-android/pull/739
+
+#### Fixes
+- Prevent the out of memory crash when adding events to the SQLiteDatabase
+https://github.com/mixpanel/mixpanel-android/pull/737
+- Enable tracking null property value
+https://github.com/mixpanel/mixpanel-android/pull/736
+- Fix string compare
+https://github.com/mixpanel/mixpanel-android/pull/735
+
 #### [v5.8.8](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.8.8)
 _Mar 25th - 2021_
 #### Fixes
