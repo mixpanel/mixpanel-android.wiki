@@ -1,7 +1,7 @@
 #### [v5.9.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.9.0)
 _April 29th - 2021_
 #### Features
-- add `setUseIpAddressForGeolocation`, `setEnableLogging` and `setServerURL`
+- add `setUseIpAddressForGeolocation`, `setEnableLogging` and `setServerURL`.
 Now you can disable/enagle geo location tracking or the server URL in the run time
 https://github.com/mixpanel/mixpanel-android/pull/739
 
