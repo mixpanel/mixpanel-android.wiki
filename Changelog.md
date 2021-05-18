@@ -1,3 +1,10 @@
+#### [v5.9.1](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.9.1)
+_May 18th - 2021_
+
+#### Fixes
+- Migrate to Airship 12.x for the integration
+https://github.com/mixpanel/mixpanel-android/pull/742
+
 #### [v5.9.0](https://github.com/mixpanel/mixpanel-android/releases/tag/v5.9.0)
 _April 29th - 2021_
 #### Features
