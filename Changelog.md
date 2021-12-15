@@ -1,3 +1,38 @@
+#
+
+## [v5.9.6](https://github.com/mixpanel/mixpanel-android/tree/v5.9.6) (2021-12-14)
+
+**Closed issues:**
+
+- java.lang.ClassNotFoundException when calling MixpanelAPI.getInstance in 5.9.3 [\#766](https://github.com/mixpanel/mixpanel-android/issues/766)
+- Please add trailing slashes to request endpoints in the Android SDK. [\#764](https://github.com/mixpanel/mixpanel-android/issues/764)
+
+**Merged pull requests:**
+
+- Remove integrations code for braze and airship [\#770](https://github.com/mixpanel/mixpanel-android/pull/770)
+- Readme change: rebrand for live view report to events report [\#767](https://github.com/mixpanel/mixpanel-android/pull/767)
+
+#
+
+## [v5.9.5](https://github.com/mixpanel/mixpanel-android/tree/v5.9.5) (2021-10-19)
+
+### Enhancements
+
+- Add trailing slashes to request endpoint to in parity with iOS [\#765](https://github.com/mixpanel/mixpanel-android/pull/765)
+
+**Closed issues:**
+
+- Android 4 NullPointerException [\#763](https://github.com/mixpanel/mixpanel-android/issues/763)
+- Mixpanel 5.9.3 org/jacoco/agent/rt/internal\_8ff85ea/Offline [\#761](https://github.com/mixpanel/mixpanel-android/issues/761)
+
+#
+
+## [v5.9.4](https://github.com/mixpanel/mixpanel-android/tree/v5.9.4) (2021-10-08)
+
+### Fixes
+
+- Fix java.lang.NoClassDefFoundError: Failed resolution of: Lorg/jacoco/agent/rt/internal\_8ff85ea/Offline [\#762](https://github.com/mixpanel/mixpanel-android/pull/762)
+
 ####  [v5.9.3](https://github.com/mixpanel/mixpanel-android/tree/v5.9.3) (2021-10-07)
 
 ####  Fixes
