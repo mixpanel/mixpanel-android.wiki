@@ -1,47 +1,38 @@
+#### [v6.0.0](https://github.com/mixpanel/mixpanel-android/tree/v6.0.0) (2022-01-02)
+-  Remove Messages & Experiments feature, for more detail, please check this [post](https://mixpanel.com/blog/why-were-sunsetting-messaging-and-experiments/#:~:text=A%20year%20from%20now%2C%20on,offering%20discounts%20for%20getting%20started):
+- Deprecate both the Mixpanel default property `$google_play_services`  and tracking Install Referrer in favor of not being marked as containing Ads. 
 #
 
-## [v6.0.0-beta2](https://github.com/mixpanel/mixpanel-android/tree/v6.0.0-beta2) (2021-12-18)
+#### [v5.9.6](https://github.com/mixpanel/mixpanel-android/tree/v5.9.6) (2021-12-14)
 
-Deprecate both the Mixpanel default property `$google_play_services`  and tracking Install Referrer in favor of not being marked as containing Ads. 
-
-On Jan 1, 2022, we’ll remove the [Messages & Experiments](https://mixpanel.com/blog/why-were-sunsetting-messaging-and-experiments/#:~:text=A%20year%20from%20now%2C%20on,offering%20discounts%20for%20getting%20started) feature from Mixpanel. For now, you can choose to opt into our beta version without the Messages & Experiments feature support.
-
-The beta version v6.0.0-beta2 is in parity with v5.9.6 but without the Messages & Experiments feature support. For more details, see our [changelog](https://github.com/mixpanel/mixpanel-android/wiki/Changelog)
-
-To install this SDK, see our [integration guide](https://developer.mixpanel.com/docs/android-quickstart)
-
-#
-
-## [v5.9.6](https://github.com/mixpanel/mixpanel-android/tree/v5.9.6) (2021-12-14)
-
-**Closed issues:**
+#### Closed issues
 
 - java.lang.ClassNotFoundException when calling MixpanelAPI.getInstance in 5.9.3 [\#766](https://github.com/mixpanel/mixpanel-android/issues/766)
 - Please add trailing slashes to request endpoints in the Android SDK. [\#764](https://github.com/mixpanel/mixpanel-android/issues/764)
 
-**Merged pull requests:**
+#### Merged pull requests
 
 - Remove integrations code for braze and airship [\#770](https://github.com/mixpanel/mixpanel-android/pull/770)
 - Readme change: rebrand for live view report to events report [\#767](https://github.com/mixpanel/mixpanel-android/pull/767)
 
 #
 
-## [v5.9.5](https://github.com/mixpanel/mixpanel-android/tree/v5.9.5) (2021-10-19)
+#### [v5.9.5](https://github.com/mixpanel/mixpanel-android/tree/v5.9.5) (2021-10-19)
 
-### Enhancements
+#### Enhancements
 
 - Add trailing slashes to request endpoint to in parity with iOS [\#765](https://github.com/mixpanel/mixpanel-android/pull/765)
 
-**Closed issues:**
+#### Closed issues
 
 - Android 4 NullPointerException [\#763](https://github.com/mixpanel/mixpanel-android/issues/763)
 - Mixpanel 5.9.3 org/jacoco/agent/rt/internal\_8ff85ea/Offline [\#761](https://github.com/mixpanel/mixpanel-android/issues/761)
 
 #
 
-## [v5.9.4](https://github.com/mixpanel/mixpanel-android/tree/v5.9.4) (2021-10-08)
+#### [v5.9.4](https://github.com/mixpanel/mixpanel-android/tree/v5.9.4) (2021-10-08)
 
-### Fixes
+#### Fixes
 
 - Fix java.lang.NoClassDefFoundError: Failed resolution of: Lorg/jacoco/agent/rt/internal\_8ff85ea/Offline [\#762](https://github.com/mixpanel/mixpanel-android/pull/762)
 
@@ -51,7 +42,7 @@ To install this SDK, see our [integration guide](https://developer.mixpanel.com/
 
 - Remove typo in the class name `LocalBroadcastManager` for reflection [\#760](https://github.com/mixpanel/mixpanel-android/pull/760)
 
-#### Closed issues:**
+#### Closed issues
 
 - Google Play policy to update targetSdkVersion to 30 [\#756](https://github.com/mixpanel/mixpanel-android/issues/756)
 - Failed resolution of: Lcom/google/firebase/iid/FirebaseInstanceId [\#744](https://github.com/mixpanel/mixpanel-android/issues/744)
